@@ -532,6 +532,7 @@ export let categories = {
   "ingredient-cuisine": "👨‍🍳",
   "cuisine-du-monde": "🍜",
   "petit-dej": "🥣",
+  "frais": "🍽️",
   "000-none": "❓"
 }
 
